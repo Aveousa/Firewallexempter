@@ -1,0 +1,2 @@
+# Firewallexempter
+一种可能的ACE反复踢出对局的解决办法
